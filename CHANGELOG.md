@@ -1,3 +1,8 @@
+## 6.0.2 - 28 December 2026
+
+- Maintenance
+	- \#460 Upgrade POI to 6.0.1
+
 ## 6.0.1 - 16 November 2026
 
 - Fixes
