@@ -5,7 +5,7 @@ component{
 	property name="classpathDirectories";
 	property name="libPath";
 	property name="minimumSupportedJvmVersion" default="17";//update this as necessary
-	property name="ooxmlVersion" default="6.0.0";
+	property name="ooxmlVersion" default="6.0.1";
 	property name="rootPath";
 	property name="srcPath";
 	property name="tempDirectoryPath";
